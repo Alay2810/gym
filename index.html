@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fitnation Gym and Health Cafe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="home">
+    <a class="logo" href="#home" aria-label="Fitnation home">
+      <img src="assets/fitnation.jpg" alt="Fitnation logo" width="214" height="48">
+    </a>
+    <nav id="primaryNav" aria-label="Primary">
+      <a href="#home">Home</a>
+      <a href="#programs">Programs</a>
+      <a href="#coaching">Coaching</a>
+      <a href="#plans">Plans</a>
+      <a href="#visit">Visit</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn ghost" href="#plans">Join Now</a>
+      <button class="theme-toggle" type="button" aria-label="Toggle color mode" aria-pressed="false">
+        <span class="theme-icon">☀️</span>
+      </button>
+      <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primaryNav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__text">
+        <p class="eyebrow">Vadodara · Science-Based Training</p>
+        <h1>Fitnation Gym &amp; Health Cafe</h1>
+        <p class="lead">Personal training studio and health cafe delivering <strong>1-on-1 coaching</strong>, rehab-focused programming, and strength communities that stay accountable together.</p>
+        <div class="hero__ctas">
+          <button class="btn" type="button" id="bookFreeBtn">Book a Free Session</button>
+          <a class="btn ghost" href="https://www.instagram.com/fitnationthegym" target="_blank" rel="noreferrer">Follow @fitnationthegym</a>
+        </div>
+        <ul class="stats">
+          <li><span>286</span>Posts</li>
+          <li><span>1,158</span>Followers</li>
+          <li><span>256</span>Following</li>
+        </ul>
+      </div>
+      <div class="hero__media">
+        <div class="mockup-card">
+          <p class="tag">Today at Fitnation</p>
+          <h3>Intent makes the muscles</h3>
+          <p>Premium equipment, sun-lit turf decks, and certified coaches bring out your best reps daily.</p>
+          <div class="chip-row">
+            <span class="chip">Strength</span>
+            <span class="chip">Tabata</span>
+            <span class="chip">Lifts</span>
+          </div>
+        </div>
+        <div class="floating-card">
+          <p>"Best in town for 1-on-1 training. Rehab support that keeps me lifting."</p>
+          <span>— Fitnation member</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="highlights" aria-label="Class highlights">
+      <article>
+        <h3>Strength</h3>
+        <p>Progressive overload sessions with close coach supervision and weekly feedback loops.</p>
+      </article>
+      <article>
+        <h3>Tabata</h3>
+        <p>Fast-paced intervals that squeeze sweat equity into 30 minutes with heart-rate tracking.</p>
+      </article>
+      <article>
+        <h3>Lifts</h3>
+        <p>Barbell mechanics, Olympic lift skill work, and accessory programming for better totals.</p>
+      </article>
+      <article>
+        <h3>About us</h3>
+        <p>Fitnation Gym &amp; Health Cafe brings coaching, nutrition, and community together on one rooftop space.</p>
+      </article>
+      <article>
+        <h3>Reviews</h3>
+        <p>Members rave about the inclusive vibe, science-backed workouts, and quick rehab support.</p>
+      </article>
+    </section>
+
+    <section id="programs" class="programs">
+      <div class="section-head">
+        <p class="eyebrow">Build your best body</p>
+        <h2>Signature Programs</h2>
+        <p>Pick your training track or mix formats for a weekly routine that never feels stale.</p>
+      </div>
+      <div class="program-grid">
+        <article>
+          <h3>Weight Training</h3>
+          <p>Time under tension, split plans, and metrics that make every lift count.</p>
+        </article>
+        <article>
+          <h3>Aerobics</h3>
+          <p>Cardio choreography that keeps the pulse steady while improving coordination.</p>
+        </article>
+        <article>
+          <h3>Zumba</h3>
+          <p>Latin and international beats fused with fun calorie-burning moves.</p>
+        </article>
+        <article>
+          <h3>Calisthenics</h3>
+          <p>Bodyweight mastery sessions to unlock pull-ups, planches, and resilience.</p>
+        </article>
+        <article>
+          <h3>Agility Training</h3>
+          <p>Speed ladders, sleds, and quick-change drills that sharpen multi-direction movement.</p>
+        </article>
+        <article>
+          <h3>HIIT Core</h3>
+          <p>Alternating high-intensity efforts with micro recoveries for a crushing core burn.</p>
+        </article>
+        <article>
+          <h3>Personal Training</h3>
+          <p>Dedicated coach, custom programs, and data-led recovery built around your lifestyle.</p>
+        </article>
+        <article>
+          <h3>Competition Prep</h3>
+          <p>Stage-ready conditioning, posing practice, and accountability pods.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="coaching" class="coaching">
+      <div class="section-head">
+        <p class="eyebrow">Why choose us</p>
+        <h2>Coaching that hits different</h2>
+        <p>From rehab to records, our trainers keep you safe, strong, and supported.</p>
+      </div>
+      <div class="feature-grid">
+        <article>
+          <h3>Modern Equipment</h3>
+          <p>Rooftop rigs, sled tracks, assault bikes, and calibrated plates ready every morning.</p>
+        </article>
+        <article>
+          <h3>Certified Trainers</h3>
+          <p>Science-first coaches experienced in rehab, mobility, and strength performance.</p>
+        </article>
+        <article>
+          <h3>Great Programs</h3>
+          <p>Balanced weekly cycles mixing strength, metabolic conditioning, and mobility.</p>
+        </article>
+        <article>
+          <h3>Inclusive Crowd</h3>
+          <p>Every athlete level fits in—beginners, competitors, and comeback stories alike.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="plans" class="plans">
+      <div class="section-head">
+        <p class="eyebrow">Special plan</p>
+        <h2>Memberships that scale with you</h2>
+      </div>
+      <div class="plan-grid">
+        <article>
+          <p class="tag">Basic</p>
+          <h3>₹1,300 / month</h3>
+          <ul>
+            <li>Strength Training floor access</li>
+            <li>Guided weight training blocks</li>
+            <li>Instructor supervised evenings</li>
+            <li>Mobility + muscle stretching</li>
+          </ul>
+          <button class="btn" type="button" data-plan="Basic Package">Start Basic</button>
+        </article>
+        <article>
+          <p class="tag">Premium</p>
+          <h3>₹4,000 / month</h3>
+          <ul>
+            <li>All Basic perks</li>
+            <li>HIIT + Zumba classes</li>
+            <li>Agility &amp; cardio zone</li>
+            <li>Monthly body composition audit</li>
+          </ul>
+          <button class="btn" type="button" data-plan="Premium Package">Upgrade Premium</button>
+        </article>
+        <article>
+          <p class="tag">Diamond</p>
+          <h3>₹8,000 / month</h3>
+          <ul>
+            <li>Unlimited classes &amp; PT slots</li>
+            <li>Calisthenics coaching pods</li>
+            <li>Group sessions + recovery</li>
+            <li>Nutrition cafe credits</li>
+          </ul>
+          <button class="btn" type="button" data-plan="Diamond Package">Go Diamond</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="testimonials">
+      <div class="section-head">
+        <p class="eyebrow">Member love</p>
+        <h2>Reviews that keep us humbled</h2>
+      </div>
+      <div class="testimonial-grid">
+        <article>
+          <p>"Fitnation transformed my routine. The trainers know how to push without risking form."</p>
+          <h4>Kiran · Software Engineer</h4>
+        </article>
+        <article>
+          <p>"Not just a gym; it's a community. Every session feels like an event."</p>
+          <h4>Rohit · Student</h4>
+        </article>
+        <article>
+          <p>"Rehab guidance kept me lifting while recovering. The rooftop view is a bonus."</p>
+          <h4>Dhanush · Athlete</h4>
+        </article>
+      </div>
+    </section>
+
+    <section class="visit-info" id="visit">
+      <div class="section-head">
+        <p class="eyebrow">Plan your visit</p>
+        <h2>Timetable &amp; Location</h2>
+        <p>Pick a slot that suits you, then tap the map to open Google Maps with instant directions.</p>
+      </div>
+      <div class="visit-grid">
+        <article class="schedule-card" aria-label="Weekly timetable">
+          <div class="card-head">
+            <h3>Fitnation Timetable</h3>
+            <p>Daily training hours</p>
+          </div>
+          <dl class="schedule-list">
+            <div class="schedule-row">
+              <dt>Monday</dt>
+              <dd>06:00 AM – 10:00 PM</dd>
+            </div>
+            <div class="schedule-row">
+              <dt>Tuesday</dt>
+              <dd>06:00 AM – 10:00 PM</dd>
+            </div>
+            <div class="schedule-row">
+              <dt>Wednesday</dt>
+              <dd>06:00 AM – 10:00 PM</dd>
+            </div>
+            <div class="schedule-row">
+              <dt>Thursday</dt>
+              <dd>06:00 AM – 10:00 PM</dd>
+            </div>
+            <div class="schedule-row">
+              <dt>Friday</dt>
+              <dd>06:00 AM – 10:00 PM</dd>
+            </div>
+            <div class="schedule-row">
+              <dt>Saturday</dt>
+              <dd>06:00 AM – 10:00 PM</dd>
+            </div>
+            <div class="schedule-row">
+              <dt>Sunday</dt>
+              <dd>Community events / DM</dd>
+            </div>
+          </dl>
+        </article>
+
+        <article class="map-card" aria-label="Map location">
+          <div class="card-head">
+            <h3>Map Location</h3>
+            <p>Facet Square Building rooftop, Vadodara</p>
+          </div>
+          <div class="map-wrapper">
+            <iframe title="Fitnation Gym location" loading="lazy" allowfullscreen
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=Fitnation+GYM,+Facet+Square+Building,+Vasna+Bhayli+Road,+Vadodara&output=embed"></iframe>
+            <a class="map-overlay" href="https://www.google.com/maps/dir/?api=1&destination=Fitnation+GYM,+Facet+Square+Building,+Vasna+-+Bhayli+Main+Rd,+Vadodara,+Gujarat+391410&travelmode=driving" target="_blank" rel="noreferrer">
+              Start Directions
+            </a>
+          </div>
+          <p class="map-note">Tap anywhere to open Google Maps with Fitnation pre-set as the destination; Maps will use your current location for the route.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <div>
+      <p class="eyebrow">Visit us</p>
+      <h3>Fitnation GYM</h3>
+      <p>5th Floor, Facet Square Building,<br> Vasna - Bhayli Main Rd, Near Navrachana University,<br> Vadodara, Gujarat, India, 391410</p>
+      <p>📞 <a href="tel:+917069000012">70690 00012</a></p>
+      <p>✉️ <a href="mailto:info@fitnationgyms.in">info@fitnationgyms.in</a></p>
+    </div>
+    <form class="contact-form" id="contactForm" novalidate>
+      <label>
+        <span>Name</span>
+        <input type="text" name="name" placeholder="Your name" required>
+      </label>
+      <label>
+        <span>Email</span>
+        <input type="email" name="email" placeholder="you@example.com" required>
+      </label>
+      <label>
+        <span>Message</span>
+        <textarea name="message" rows="3" placeholder="Tell us about your goals" required></textarea>
+      </label>
+      <button class="btn" type="submit">Send enquiry</button>
+    </form>
+    <div class="footer-meta">
+      <p>Follow our day-to-day</p>
+      <div class="socials">
+        <a class="social-icon instagram" href="https://www.instagram.com/fitnationthegym" target="_blank" rel="noreferrer" aria-label="Follow Fitnation on Instagram">
+          <svg viewBox="0 0 24 24" role="img" aria-hidden="true">
+            <path fill="currentColor" d="M7 2h10c2.76 0 5 2.24 5 5v10c0 2.76-2.24 5-5 5H7c-2.76 0-5-2.24-5-5V7c0-2.76 2.24-5 5-5zm0 2c-1.66 0-3 1.34-3 3v10c0 1.66 1.34 3 3 3h10c1.66 0 3-1.34 3-3V7c0-1.66-1.34-3-3-3H7zm5 3.5A5.5 5.5 0 1 1 6.5 13 5.5 5.5 0 0 1 12 7.5zm0 2A3.5 3.5 0 1 0 15.5 13 3.5 3.5 0 0 0 12 9.5zm6.25-4.25a1.25 1.25 0 1 1-1.25 1.25 1.25 1.25 0 0 1 1.25-1.25z" />
+          </svg>
+        </a>
+        <a class="social-icon whatsapp" href="#" aria-label="Chat with Fitnation on WhatsApp" data-whatsapp-link>
+          <svg viewBox="0 0 24 24" role="img" aria-hidden="true">
+            <path fill="currentColor" d="M20.52 3.48A11.76 11.76 0 0 0 12 0a11.86 11.86 0 0 0-10.31 17.9L0 24l6.28-1.64A11.82 11.82 0 0 0 12 24h.01A11.86 11.86 0 0 0 24 11.99a11.74 11.74 0 0 0-3.48-8.51zM12 21.56h-.01a9.57 9.57 0 0 1-4.89-1.34l-.35-.2-3.73.97 1-3.63-.23-.37A9.56 9.56 0 0 1 2.44 12 9.59 9.59 0 0 1 12 2.44a9.54 9.54 0 0 1 9.55 9.53 9.6 9.6 0 0 1-9.55 9.59zm5.25-7.16c-.29-.15-1.71-.84-1.97-.94s-.46-.15-.65.15-.75.94-.92 1.13-.34.22-.63.07a7.82 7.82 0 0 1-2.3-1.42 8.56 8.56 0 0 1-1.58-1.97c-.16-.29 0-.45.12-.6.12-.12.29-.29.42-.44a2 2 0 0 0 .29-.49.54.54 0 0 0 0-.5c0-.14-.64-1.55-.88-2.13s-.46-.49-.63-.5h-.54a1 1 0 0 0-.71.34 3 3 0 0 0-.94 2.21 5.28 5.28 0 0 0 1.11 2.81 12 12 0 0 0 4.53 4.24 15.5 15.5 0 0 0 1.58.58 3.81 3.81 0 0 0 1.74.11 2.85 2.85 0 0 0 1.86-1.31 2.34 2.34 0 0 0 .16-1.31c-.06-.1-.26-.17-.55-.31z" />
+          </svg>
+        </a>
+        <a class="social-icon location" href="https://www.google.com/maps/dir/?api=1&destination=Fitnation+GYM,+Facet+Square+Building,+Vasna+-+Bhayli+Main+Rd,+Vadodara,+Gujarat+391410&travelmode=driving" target="_blank" rel="noreferrer" aria-label="Open Fitnation on Google Maps">
+          <svg viewBox="0 0 24 24" role="img" aria-hidden="true">
+            <path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 6.27 12.45 6.53 12.74a.7.7 0 0 0 .94.06l.06-.06C12.73 21.45 19 14.25 19 9a7 7 0 0 0-7-7zm0 17.56C10.1 17.19 7 12.62 7 9a5 5 0 0 1 10 0c0 3.62-3.1 8.19-5 10.56zM12 6.5A2.5 2.5 0 1 0 14.5 9 2.5 2.5 0 0 0 12 6.5z" />
+          </svg>
+        </a>
+      </div>
+      <p class="copy">© 2025 Fitnation Gym and Health Cafe</p>
+    </div>
+  </footer>
+
+  <div class="booking-modal" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="bookingTitle" aria-hidden="true">
+    <div class="booking-modal__panel">
+      <button class="modal-close" type="button" data-close-modal aria-label="Close booking form">×</button>
+      <p class="eyebrow">Book free session</p>
+      <h3 id="bookingTitle">Lock your slot</h3>
+      <p class="booking-subtext">Pick a day within the next three days and select a one-hour window that works for you. A coach will confirm on WhatsApp.</p>
+      <form id="bookingForm">
+        <label>
+          <span>Choose day</span>
+          <select id="bookingDay" required>
+            <option value="">Select day</option>
+          </select>
+        </label>
+        <label>
+          <span>Choose time (1 hour slot)</span>
+          <select id="bookingTime" required>
+            <option value="">Select time</option>
+          </select>
+        </label>
+        <button class="btn" type="submit">Confirm slot</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="booking-modal" id="membershipModal" role="dialog" aria-modal="true" aria-labelledby="membershipTitle" aria-hidden="true">
+    <div class="booking-modal__panel">
+      <button class="modal-close" type="button" data-close-membership aria-label="Close membership form">×</button>
+      <p class="eyebrow">Membership plans</p>
+      <h3 id="membershipTitle">Secure your membership</h3>
+      <p class="booking-subtext">Tell us how to reach you and we will lock the selected membership plan via WhatsApp.</p>
+      <p class="selected-plan">Selected plan: <span id="selectedPlanLabel">Basic Package</span></p>
+      <form id="membershipForm">
+        <input type="hidden" id="membershipPlan" value="">
+        <label>
+          <span>Name</span>
+          <input type="text" name="memberName" placeholder="Your name" required>
+        </label>
+        <label>
+          <span>Email</span>
+          <input type="email" name="memberEmail" placeholder="you@example.com" required>
+        </label>
+        <label>
+          <span>Phone number</span>
+          <input type="tel" name="memberPhone" placeholder="10-digit phone" required>
+        </label>
+        <button class="btn" type="submit">Send to WhatsApp</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const WHATSAPP_NUMBER = '918128363209';
+    const QUICK_CHAT_NUMBER = '918128363209';
+
+    (function () {
+      const topLinks = document.querySelectorAll('a[href="#home"]');
+      if (topLinks.length === 0) return;
+
+      topLinks.forEach((link) => {
+        link.addEventListener('click', (event) => {
+          event.preventDefault();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      });
+    })();
+
+    (function () {
+      const header = document.querySelector('.site-header');
+      const toggle = document.querySelector('.menu-toggle');
+      const nav = document.getElementById('primaryNav');
+
+      if (!header || !toggle || !nav) return;
+
+      const closeMenu = () => {
+        header.classList.remove('nav-open');
+        toggle.setAttribute('aria-expanded', 'false');
+      };
+
+      toggle.addEventListener('click', () => {
+        const isOpen = header.classList.toggle('nav-open');
+        toggle.setAttribute('aria-expanded', String(isOpen));
+      });
+
+      nav.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', closeMenu);
+      });
+
+      window.addEventListener('resize', () => {
+        if (window.innerWidth > 960) {
+          closeMenu();
+        }
+      });
+    })();
+
+    (function () {
+      const toggleButton = document.querySelector('.theme-toggle');
+      const root = document.documentElement;
+      if (!toggleButton || !root) return;
+
+      const storageKey = 'fitnation-theme';
+      const savedTheme = localStorage.getItem(storageKey);
+
+      if (savedTheme === 'light') {
+        root.classList.add('theme-light');
+        toggleButton.setAttribute('aria-pressed', 'true');
+        toggleButton.querySelector('.theme-icon').textContent = '🌙';
+      }
+
+      toggleButton.addEventListener('click', () => {
+        const isLight = root.classList.toggle('theme-light');
+        const pressed = toggleButton.getAttribute('aria-pressed') === 'true';
+        toggleButton.setAttribute('aria-pressed', String(!pressed));
+        toggleButton.querySelector('.theme-icon').textContent = isLight ? '🌙' : '☀️';
+        localStorage.setItem(storageKey, isLight ? 'light' : 'dark');
+      });
+    })();
+
+    function openWhatsAppChat(message = '', phone = WHATSAPP_NUMBER) {
+      const encodedMessage = encodeURIComponent(message);
+      const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+      const desktopBase = 'https://web.whatsapp.com/send';
+      const mobileBase = 'https://wa.me/';
+      const baseUrl = isMobile
+        ? `${mobileBase}${phone}`
+        : `${desktopBase}?phone=${phone}`;
+      const url = message ? `${baseUrl}${isMobile ? `?text=${encodedMessage}` : `&text=${encodedMessage}`}` : baseUrl;
+      const win = window.open(url, '_blank');
+      if (!win) {
+        window.location.href = url;
+      }
+    }
+
+    (function () {
+      const quickChatLink = document.querySelector('[data-whatsapp-link]');
+      if (quickChatLink) {
+        quickChatLink.addEventListener('click', (event) => {
+          event.preventDefault();
+          openWhatsAppChat('Hi Fitnation team, I would like to know more about memberships.', QUICK_CHAT_NUMBER);
+        });
+      }
+    })();
+
+    (function () {
+      const form = document.getElementById('contactForm');
+      if (!form) return;
+
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+
+        const name = form.elements.namedItem('name').value.trim();
+        const email = form.elements.namedItem('email').value.trim();
+        const message = form.elements.namedItem('message').value.trim();
+
+        if (!name || !email || !message) {
+          alert('Please fill in your name, email, and message before sending.');
+          return;
+        }
+
+        const composedMessage = `Hi Fitnation team,\nName: ${name}\nEmail: ${email}\nMessage: ${message}`;
+        openWhatsAppChat(composedMessage);
+        form.reset();
+      });
+    })();
+
+    (function () {
+      const bookBtn = document.getElementById('bookFreeBtn');
+      const modal = document.getElementById('bookingModal');
+      const bookingForm = document.getElementById('bookingForm');
+      const bookingDay = document.getElementById('bookingDay');
+      const bookingTime = document.getElementById('bookingTime');
+      const closeButtons = modal ? modal.querySelectorAll('[data-close-modal]') : [];
+      const bookingWhatsappNumber = WHATSAPP_NUMBER;
+
+      if (!bookBtn || !modal || !bookingForm) return;
+
+      const generateDayOptions = () => {
+        const now = new Date();
+        bookingDay.innerHTML = '<option value="">Select day</option>';
+        for (let i = 0; i < 3; i += 1) {
+          const slot = new Date(now);
+          slot.setDate(now.getDate() + i);
+          const label = slot.toLocaleDateString('en-IN', { weekday: 'long', month: 'short', day: 'numeric' });
+          const value = slot.toISOString().split('T')[0];
+          const option = document.createElement('option');
+          option.value = value;
+          option.textContent = label;
+          bookingDay.appendChild(option);
+        }
+      };
+
+      const populateTimeOptions = () => {
+        bookingTime.innerHTML = '<option value="">Select time</option>';
+        for (let hour = 6; hour <= 21; hour += 1) {
+          const start = `${hour.toString().padStart(2, '0')}:00`;
+          const endHour = hour + 1;
+          const end = `${endHour.toString().padStart(2, '0')}:00`;
+          const option = document.createElement('option');
+          option.value = `${start}-${end}`;
+          option.textContent = `${start} – ${end}`;
+          bookingTime.appendChild(option);
+        }
+      };
+
+      const openModal = () => {
+        generateDayOptions();
+        populateTimeOptions();
+        modal.classList.add('is-visible');
+        modal.setAttribute('aria-hidden', 'false');
+        bookingDay.focus();
+      };
+
+      const closeModal = () => {
+        modal.classList.remove('is-visible');
+        modal.setAttribute('aria-hidden', 'true');
+        bookingForm.reset();
+      };
+
+      bookBtn.addEventListener('click', openModal);
+      closeButtons.forEach((btn) => btn.addEventListener('click', closeModal));
+      modal.addEventListener('click', (event) => {
+        if (event.target === modal) {
+          closeModal();
+        }
+      });
+
+      bookingForm.addEventListener('submit', (event) => {
+        event.preventDefault();
+        if (!bookingDay.value || !bookingTime.value) {
+          alert('Select both a day and a time slot to continue.');
+          return;
+        }
+        const readableDay = bookingDay.options[bookingDay.selectedIndex].textContent;
+        const slot = bookingTime.options[bookingTime.selectedIndex].textContent;
+        const bookingMessage = `Hi Fitnation team,\nFree session request:\nDay: ${readableDay}\nTime: ${slot}`;
+        openWhatsAppChat(bookingMessage, bookingWhatsappNumber);
+        closeModal();
+        document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+      });
+    })();
+
+    (function () {
+      const planButtons = document.querySelectorAll('.plan-grid button[data-plan]');
+      const modal = document.getElementById('membershipModal');
+      const membershipForm = document.getElementById('membershipForm');
+      const planInput = document.getElementById('membershipPlan');
+      const planLabel = document.getElementById('selectedPlanLabel');
+      const closeButtons = modal ? modal.querySelectorAll('[data-close-membership]') : [];
+      const whatsappNumber = WHATSAPP_NUMBER;
+
+      if (!modal || !membershipForm || planButtons.length === 0) return;
+
+      const openModal = (plan) => {
+        planInput.value = plan;
+        planLabel.textContent = plan;
+        modal.classList.add('is-visible');
+        modal.setAttribute('aria-hidden', 'false');
+        membershipForm.elements.namedItem('memberName').focus();
+      };
+
+      const closeModal = () => {
+        modal.classList.remove('is-visible');
+        modal.setAttribute('aria-hidden', 'true');
+        membershipForm.reset();
+      };
+
+      planButtons.forEach((button) => {
+        button.addEventListener('click', () => openModal(button.dataset.plan));
+      });
+
+      closeButtons.forEach((btn) => btn.addEventListener('click', closeModal));
+      modal.addEventListener('click', (event) => {
+        if (event.target === modal) {
+          closeModal();
+        }
+      });
+
+      membershipForm.addEventListener('submit', (event) => {
+        event.preventDefault();
+        const name = membershipForm.elements.namedItem('memberName').value.trim();
+        const email = membershipForm.elements.namedItem('memberEmail').value.trim();
+        const phone = membershipForm.elements.namedItem('memberPhone').value.trim();
+
+        if (!name || !email || !phone) {
+          alert('Please complete all details to continue.');
+          return;
+        }
+
+        const message = `Hi Fitnation team,\nMembership enquiry:\nPlan: ${planInput.value}\nName: ${name}\nEmail: ${email}\nPhone: ${phone}`;
+        openWhatsAppChat(message, whatsappNumber);
+        closeModal();
+      });
+    })();
+  </script>
+</body>
+</html>
